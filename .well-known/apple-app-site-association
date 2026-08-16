@@ -1,0 +1,19 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["F3B3XSAWHG.com.meetfood.app"],
+        "components": [
+          {
+            "/": "/invite/",
+            "comment": "Meet Food invitation landing page"
+          },
+          {
+            "/": "/invite/*",
+            "comment": "Meet Food neighbor invitations"
+          }
+        ]
+      }
+    ]
+  }
+}
